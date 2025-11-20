@@ -46,5 +46,5 @@ A complete MySQL-based Payroll Management System designed for learning and portf
 ---
 
 ## ⭐ Author
-Rohith  
+Venubabu  
 SQL Developer • Backend Learner  
